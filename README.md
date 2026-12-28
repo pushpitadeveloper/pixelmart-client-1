@@ -8,8 +8,8 @@
 
 <p align="center">
   <a href="https://pixelmart-client-coral.vercel.app/">Live Website</a> ·
-  <a href="https://github.com/shourovkumar/pixelmart-client">Client Repository</a> ·
-  <a href="https://github.com/shourovkumar/pixelmart-server">Server Repository</a>
+  <a href="https://github.com/pushpitadeveloper/pixelmart-client">Client Repository</a> ·
+  <a href="https://github.com/pushpitadeveloper/pixelmart-server">Server Repository</a>
 </p>
 
 ---
@@ -95,7 +95,7 @@ PixelMart Server (Express / TypeScript)
 ### 1. Clone the Repository
 
 ```bash
-git clone https://github.com/shourovkumar/pixelmart-client.git
+git clone https://github.com/pushpitadeveloper/pixelmart-client.git
 cd pixelmart-client
 ```
 
@@ -135,7 +135,7 @@ npm run build
 
 The backend API is maintained separately:
 
-- **Server:** https://github.com/shourovkumar/pixelmart-server
+- **Server:** https://github.com/pushpitadeveloper/pixelmart-server
 
 ## Deployment
 
@@ -155,9 +155,9 @@ Configure the production API URL and all required authentication and storage env
 
 **Shourov Kumar**
 
-GitHub: https://github.com/shourovkumar
+GitHub: https://github.com/pushpitadeveloper
 
-Portfolio: https://shourovkumar.com
+Portfolio:  https://pushpita-professional-portfolio.netlify.app/
 
 ---
 
